@@ -1,0 +1,51 @@
+
+body {
+    margin: 0;
+    min-height: 100vh;
+    background-color: #050518;
+ 
+}
+
+#uppertitle {
+    font-family: 'Space Grotes', Courier, monospace;
+    text-align: center;
+    font-size: 70px;
+}
+.uppersection {
+    background-image: url(https://imgs.search.brave.com/aSSB3unn4pVRwF3tVAnafuCtso-Dx4HsA3lcd8Hb3Cg/rs:fit:860:0:0:0/g:ce/aHR0cHM6Ly9tZWRp/YS5pc3RvY2twaG90/by5jb20vaWQvNjI5/NzA1NTQwL3Bob3Rv/L21pbGt5LXdheS5q/cGc_cz02MTJ4NjEy/Jnc9MCZrPTIwJmM9/YVR2V1dQdTJkaUhW/UUhHUUhVbVdsanV6/Sy1jc3Z6VjNNa1Aw/SmJoVTNsVT0);
+}
+#uppertitle {
+    color: white;
+}
+#solarsystemtitle {
+    font-family: 'Space Grotes', Courier, monospace;
+    text-align: center;
+    color: white;
+}
+.solarsystemsection {
+     background-image: url(https://media.istockphoto.com/id/512250305/photo/sky-full-of-stars.jpg?s=612x612&w=0&k=20&c=ospE3c7TSbmnkc4ncjvpo0XFYR1VONdLVoJhwzFSNm4=);
+}       
+    
+#suntitle {
+    color: white;
+    font-size: 50px;
+    margin: 20px;
+    font-family: 'Space Grotes', Courier, monospace
+}
+#aboutsun {
+    color:white;
+    margin: 50px;
+
+}
+.sun {
+    display: flex;
+}
+#sunmorearticle {
+    
+    display: flex;
+    justify-content: center;
+    font-size: 50px;
+    background-color: black;
+    color:white;
+    text-decoration: none;
+}
