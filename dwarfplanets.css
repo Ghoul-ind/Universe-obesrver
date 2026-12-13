@@ -1,0 +1,21 @@
+body {
+    margin: 0;
+    min-height: 100vh;
+    color: blueviolet;
+}
+body:hover {
+    transform: scale(1.01);
+}
+#uppertitle {
+    font-size: 40px;
+    font-family: 'Space Grotes', Courier, monospace;
+}
+#uppersection{
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    background-color: black;
+}
+#backtosolarsystemlink{
+justify-content: left;
+}

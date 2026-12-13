@@ -7,11 +7,16 @@ body {
 }
 
 #uppertitle {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
     font-family: 'Space Grotes', Courier, monospace;
     text-align: center;
     font-size: 70px;
 }
 .uppersection {
+     display: flex;
+    flex-wrap: wrap;
     background-image: url(https://imgs.search.brave.com/aSSB3unn4pVRwF3tVAnafuCtso-Dx4HsA3lcd8Hb3Cg/rs:fit:860:0:0:0/g:ce/aHR0cHM6Ly9tZWRp/YS5pc3RvY2twaG90/by5jb20vaWQvNjI5/NzA1NTQwL3Bob3Rv/L21pbGt5LXdheS5q/cGc_cz02MTJ4NjEy/Jnc9MCZrPTIwJmM9/YVR2V1dQdTJkaUhW/UUhHUUhVbVdsanV6/Sy1jc3Z6VjNNa1Aw/SmJoVTNsVT0);
 }
 #uppertitle {
@@ -23,29 +28,100 @@ body {
     color: white;
 }
 .solarsystemsection {
-     background-image: url(https://media.istockphoto.com/id/512250305/photo/sky-full-of-stars.jpg?s=612x612&w=0&k=20&c=ospE3c7TSbmnkc4ncjvpo0XFYR1VONdLVoJhwzFSNm4=);
-}       
     
-#suntitle {
+     background-image: url(https://media.istockphoto.com/id/512250305/photo/sky-full-of-stars.jpg?s=612x612&w=0&k=20&c=ospE3c7TSbmnkc4ncjvpo0XFYR1VONdLVoJhwzFSNm4=);
+}      
+    
+#suntitle, #mercurytitle ,#venustitle,#earthtitle,#earthmoontitle,#marstitle,#marsmoontitle,#jupitertitle,#jupitermoontitle,#saturntitle,#saturnmoontitle,#uranustitle,#uranusmoontitle,#neptunetitle,#neptunemoontitle {
+     display: flex;
+    flex-wrap: wrap;
     color: white;
     font-size: 50px;
     margin: 20px;
     font-family: 'Space Grotes', Courier, monospace
 }
-#aboutsun {
+#aboutsun,#aboutmercury,#aboutvenus,#aboutearth,#aboutearthmoon,#aboutmars,#aboutmarsmoon,#aboutjupiter,#aboutjupitermoon,#aboutsaturn,#aboutsaturnmoon,#abouturanus,#abouturanusmoon,#aboutneptune,#aboutneptunemoon {
+     display: flex;
+    flex-wrap: wrap;
     color:white;
     margin: 50px;
 
 }
-.sun {
-    display: flex;
+.sun,.mercury,.venus,.earth,.earthmoon,.mars,.marsmoon,.jupiter,.jupitermoon,.saturn,.saturnmoon,.uranus,.uranusmoon,.neptune,.neptunemoon {
+     display: flex;
+    flex-wrap: wrap;
+    justify-content: center ;
 }
-#sunmorearticle {
-    
+#sunmorearticle,#mercurymorearticle,#venusmorearticle,#earthmorearticle,#earthmoonmorearticle,#marsmorearticle,#marsmoonmorearticle,#jupitermorearticle,#jupitermoonmorearticle,#saturnmorearticle,#saturnmoonmorearticle,#uranusmorearticle,#uranusmoonmorearticle,#neptunemorearticle,#neptunemoonmorearticle {
     display: flex;
     justify-content: center;
     font-size: 50px;
-    background-color: black;
-    color:white;
+    color: white;
+    background-color:black;
+    text-decoration: none; 
+    
+}
+body  {
+    animation: fade-in 2s ease-in-out;
+}
+@keyframes fade-in{
+    from {
+        opacity: 0;
+       
+    }
+    to {
+        opacity: 1;
+        
+    }
+}
+.sun , .mercury ,.venus,.earth,.earthmoon,.mars,.marsmoon,.jupiter,.jupitermoon,.saturn,.saturnmoon,.uranus,.uranusmoon,.neptune,.neptunemoon {
+    animation: fade-in-lately 2.9s ease-in-out;
+}
+@keyframes fade-in-lately{
+    from {
+        opacity: 0;
+    }
+    to {
+        opacity: 1;
+    }
+    
+}
+.solarsystemsection {
+    transition: transform 0.3s ease;
+}
+
+.solarsystemsection:hover {
+    transform: scale(1.01);
+    
+}
+.dwarfplanets {
+            width: 200px;
+            height:  180px;
+            border-radius: 15px;
+            background-color: orangered;
+            margin: 30px;
+            background-image: url(/Dwarf\ Planets\ of\ the\ Solar\ System.png);
+            background-size: 300px;
+        }
+#dwarfplanetstitle {
+    font-size: 30px;
+    font-family: 'Space Grotes', Courier, monospace;
+    color: rgb(91, 15, 183);
+    background-color: white;
+}
+#dwarfplanetslink {
+    background-color: blue;
+    font-size: 40px;
     text-decoration: none;
+    
+}
+.dwarfplanets:hover {
+    transform: scale(1.05);
+}
+
+#infosection {
+    text-align: center;
+    background-color: black;
+    color: white;
+    font-family: 'Space Grotes', Courier, monospace;
 }
