@@ -23,9 +23,14 @@ There is no use of ai in this project.
 
 ## Screenshots
 <img width="1917" height="895" alt="Screenshot 2026-12-11 213058" src="https://github.com/user-attachments/assets/244322cf-dbfe-4fc5-953f-6cfac9e3c416" />
+<img width="1917" height="867" alt="Screenshot 2026-12-14 052541" src="https://github.com/user-attachments/assets/7b282954-7eb8-4da9-9ffd-76f58f6b3af3" />
+
 
 ## Update
 - Added solar system section and sun.
+- Added solar system all planets.
+- Added moons.
+- Added Animations
 
 
 Thanks for reading.
